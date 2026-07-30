@@ -1,0 +1,27 @@
+Paciente          Tela/Web         ConsultaController      ConsultaService      ConsultaRepository      Banco de Dados
+    |                 |                    |                     |                      |                     |
+    | Seleciona médico|                    |                     |                      |                     |
+    | e data          |                    |                     |                      |                     |
+    |---------------->|                    |                     |                      |                     |
+    |                 | Envia requisição   |                     |                      |                     |
+    |                 |------------------->|                     |                      |                     |
+    |                 |                    | agendarConsulta()   |                      |                     |
+    |                 |                    |-------------------->|                      |                     |
+    |                 |                    |                     | verificarDisponibilidade()
+    |                 |                    |                     |--------------------->|                     |
+    |                 |                    |                     |                      | consultar horário   |
+    |                 |                    |                     |                      |-------------------->|
+    |                 |                    |                     |                      |<--------------------|
+    |                 |                    |                     | horário disponível   |                     |
+    |                 |                    |                     |<---------------------|                     |
+    |                 |                    |                     | salvarConsulta()     |                     |
+    |                 |                    |                     |--------------------->|                     |
+    |                 |                    |                     |                      | INSERT              |
+    |                 |                    |                     |                      |-------------------->|
+    |                 |                    |                     |                      |<--------------------|
+    |                 |                    |                     | consulta salva       |                     |
+    |                 |                    |<--------------------|                      |                     |
+    |                 | resposta de sucesso|                     |                      |                     |
+    |                 |<-------------------|                     |                      |                     |
+    | Consulta        |                    |                     |                      |                     |
+    | agendada!       |                    |                     |                      |                     |
