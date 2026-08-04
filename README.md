@@ -103,7 +103,7 @@ Este repositório contém:
 ![Diagrama de Entidade-Relacionamento](Diagramas/diagrama-E-R.jpg)
 
 ## Diagrama de Casos de Uso
-![Diagrama de Casos de Uso](Diagramas/diagrama-de-casos-de-uso.png)
+![Diagrama de Casos de Uso](Diagramas/diagrama-de-caso-de-uso.png)
 
 ---
 
