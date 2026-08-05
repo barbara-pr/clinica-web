@@ -1,3 +1,5 @@
+package com.barbara.clinica.service;
+
 import org.springframework.stereotype.Service;
 
 import com.barbara.clinica.model.Consulta;
